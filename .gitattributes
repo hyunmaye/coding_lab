@@ -1,0 +1,7 @@
+* text=auto
+
+# Keep Unity model, font, audio and image bytes identical on every platform.
+*.fbx binary
+*.ttf binary
+*.wav binary
+*.png binary
